@@ -1,0 +1,30 @@
+{% extends "layout.html" %}
+{% block title %}Estimates - Spero{% endblock %}
+{% block content %}
+<section class="container">
+    <h2>Estimates</h2>
+
+    <div id="estimate-app">
+        <table id="items-table">
+            <thead>
+                <tr><th>Item</th><th>Value</th><th></th></tr>
+            </thead>
+            <tbody id="items-body">
+                <!-- rows added by JS -->
+            </tbody>
+        </table>
+
+        <div class="controls">
+            <button id="add-row">Add item</button>
+            <button id="export-json">Export JSON</button>
+            <button id="send-server">Send to server (POST JSON)</button>
+        </div>
+
+        <div class="summary">
+            <strong>Total: $<span id="total">0.00</span></strong>
+        </div>
+
+        <div id="server-response" class="server-response" style="display:none"></div>
+    </div>
+</section>
+{% endblock %}
